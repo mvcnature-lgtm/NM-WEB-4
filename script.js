@@ -34,3 +34,59 @@ soundToggle.onclick = function () {
   soundToggle.setAttribute("aria-pressed", !isActive);
   soundToggle.querySelector("span").textContent = isActive ? "Play our film" : "Sound on";
 };
+
+
+// weather
+let weatherTemp = document.getElementById("weather-temp");
+let weatherCondition = document.getElementById("weather-condition");
+let weatherPlace = document.getElementById("weather-place");
+let weatherMessage = document.getElementById("weather-message");
+
+// this are the words for each weather code that the api sends
+let weatherWords = {
+  0: "Clear sky",
+  1: "Mostly clear",
+  2: "Partly cloudy",
+  3: "Cloudy",
+  45: "Foggy",
+  48: "Foggy",
+  51: "Light drizzle",
+  53: "Drizzle",
+  55: "Heavy drizzle",
+  61: "Light rain",
+  63: "Rain",
+  65: "Heavy rain",
+  71: "Light snow",
+  73: "Snow",
+  75: "Heavy snow",
+  80: "Rain showers",
+  81: "Rain showers",
+  82: "Heavy rain showers",
+  95: "Thunderstorm"
+};
+
+// weather of Munich
+function showWeather() {
+  let url = "https://api.open-meteo.com/v1/forecast?latitude=48.1351&longitude=11.582&current=temperature_2m,weather_code&timezone=auto";
+
+  fetch(url) //Here we connect with the Weather API//
+    .then(function (response) {
+      return response.json();
+    })
+    .then(function (data) {
+      let temp = data.current.temperature_2m;
+      let code = data.current.weather_code;
+
+      weatherTemp.textContent = Math.round(temp) + "°";
+      weatherCondition.textContent = weatherWords[code] || "Weather";
+      weatherPlace.textContent = "Munich, Germany";
+    })
+    .catch(function () { //This is the Text that shows when the API fails
+      weatherMessage.textContent = "Could not load the weather. Please try again later.";
+    });
+}
+
+// load the weather when the page opens
+if (weatherTemp) {
+  showWeather();
+}

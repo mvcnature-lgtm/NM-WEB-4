@@ -178,15 +178,17 @@
         <div class="container weather-block">
           <div style="flex:1;min-width:260px">
             <h2>Care that follows the weather.</h2>
-            <p class="intro-text">A quick look at today’s conditions where you are, with a skincare tip to match.</p>
+            <p class="intro-text">A quick look at today’s conditions in Munich.</p>
           </div>
-          <div class="weather-card" aria-label="Weather preview">
-            <b>28°</b>
-            <div>
-              Sunny and dry
-              <small>Choose light, hydrating textures and protect your skin.</small>
-              <small>Design preview. Live data is connected at launch.</small>
+          <div class="weather-box">
+            <div class="weather-card" aria-live="polite">
+              <b id="weather-temp">--°</b>
+              <div>
+                <span id="weather-condition">Checking the weather</span>
+                <small id="weather-place">Munich, Germany</small>
+              </div>
             </div>
+            <small class="weather-message" id="weather-message"></small>
           </div>
         </div>
       </section>
