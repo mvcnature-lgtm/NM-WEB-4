@@ -1,0 +1,748 @@
+/* Nature du Monde - styles */
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+body {
+  background: #f4f6f1;
+  color: #14261e;
+  font: 300 17px/1.7 Jost, system-ui, sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,h2,h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  font-size: 56px;
+  margin-bottom: 18px;
+}
+
+section {
+  padding: 112px 0;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.intro-text {
+  max-width: 56ch;
+  color: #4d6156;
+  font-size: 18px;
+}
+
+.alt-background {
+  background: #e7ede2;
+}
+
+@media (max-width: 1250px) {
+  h2 {
+    font-size: 52px;
+  }
+}
+
+@media (max-width: 1050px) {
+  h2 {
+    font-size: 45px;
+  }
+}
+
+@media (max-width: 900px) {
+  h2 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 820px) {
+  section {
+    padding: 80px 0;
+  }
+}
+
+@media (max-width: 780px) {
+  h2 {
+    font-size: 34px;
+  }
+}
+
+
+/* header */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  height: 76px;
+  color: #fff;
+  transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+}
+
+header.solid {
+  background: #f4f6f1;
+  color: #14261e;
+  box-shadow: 0 1px 0 rgba(20, 38, 30, 0.16);
+}
+
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  gap: 24px;
+}
+
+.logo img {
+  height: 56px;
+  width: auto;
+}
+
+.logo .logo-green {
+  display: none;
+}
+
+header.solid .logo .logo-white {
+  display: none;
+}
+
+header.solid .logo .logo-green {
+  display: block;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+nav a {
+  padding: 6px 0;
+  border-bottom: 1px solid transparent;
+}
+
+nav a:hover {
+  border-color: currentColor;
+}
+
+nav .mobile-only {
+  display: none;
+}
+
+.company-links {
+  display: flex;
+  gap: 22px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: 1px solid currentColor;
+  color: inherit;
+  border-radius: 99px;
+  padding: 8px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 1180px) {
+  .hamburger {
+    display: block;
+  }
+  nav,
+  .company-links {
+    display: none;
+  }
+  header.open {
+    background: #f4f6f1;
+    color: #14261e;
+  }
+  header.open .logo .logo-white {
+    display: none;
+  }
+  header.open .logo .logo-green {
+    display: block;
+  }
+  header.open nav {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: #f4f6f1;
+    padding: 12px 28px 28px;
+    gap: 4px;
+    font-size: 19px;
+  }
+  header.open nav a {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(20, 38, 30, 0.16);
+  }
+  header.open nav .mobile-only {
+    display: block;
+  }
+}
+
+@media (max-width: 700px) {
+  .logo img {
+    height: 44px;
+  }
+}
+
+
+/* hero */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+  background: #0f3d2e;
+}
+
+.hero > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(8, 30, 22, 0.45), rgba(8, 30, 22, 0.15) 40%, rgba(8, 30, 22, 0.75));
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+  padding-top: 130px;
+  padding-bottom: 56px;
+  width: 100%;
+}
+
+.hero h1 {
+  font-size: 66px;
+  max-width: 17ch;
+  font-weight: 500;
+}
+
+.hero p {
+  max-width: 46ch;
+  margin: 22px 0 34px;
+  font-size: 19px;
+  opacity: 0.92;
+}
+
+.button {
+  display: inline-block;
+  padding: 15px 32px;
+  border-radius: 99px;
+  background: #fff;
+  color: #0f3d2e;
+  font-weight: 500;
+  font-size: 16px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.button:hover {
+  background: #b9742e;
+  color: #fff;
+}
+
+.sound-button {
+  position: absolute;
+  right: 28px;
+  bottom: 56px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #fff;
+  border-radius: 99px;
+  padding: 10px 18px;
+  font: 400 14px Jost, sans-serif;
+  cursor: pointer;
+}
+
+.sound-button svg {
+  width: 14px;
+  height: 14px;
+}
+
+@media (max-width: 1400px) {
+  .hero h1 {
+    font-size: 60px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .hero h1 {
+    font-size: 54px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .hero h1 {
+    font-size: 46px;
+  }
+}
+
+@media (max-width: 850px) {
+  .hero h1 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 700px) {
+  .sound-button {
+    right: auto;
+    left: 28px;
+    bottom: 24px;
+  }
+  .hero .container {
+    padding-bottom: 84px;
+  }
+}
+
+
+/* categories */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 52px;
+}
+
+.category-card {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 6px;
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+  background: #e7ede2;
+}
+
+.category-card img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s;
+}
+
+.category-card:hover img {
+  transform: scale(1.05);
+}
+
+.category-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, transparent 45%, rgba(8, 30, 22, 0.82));
+}
+
+.category-card div {
+  position: relative;
+  z-index: 2;
+  padding: 22px;
+}
+
+.category-card h3 {
+  font-size: 30px;
+}
+
+.category-card p {
+  font-size: 15px;
+  opacity: 0.9;
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+@media (max-width: 1000px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .category-grid {
+    gap: 10px;
+  }
+  .category-card div {
+    padding: 14px;
+  }
+  .category-card h3 {
+    font-size: 23px;
+  }
+  .category-card p {
+    display: none;
+  }
+}
+
+
+/* about us */
+
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+}
+
+.two-columns img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.two-columns p + p {
+  margin-top: 16px;
+}
+
+.big-number {
+  font: 500 120px/1 'Cormorant Garamond', serif;
+  color: #0f3d2e;
+  margin: 36px 0 4px;
+}
+
+@media (max-width: 1300px) {
+  .big-number {
+    font-size: 110px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .big-number {
+    font-size: 95px;
+  }
+}
+
+@media (max-width: 900px) {
+  .big-number {
+    font-size: 76px;
+  }
+}
+
+@media (max-width: 860px) {
+  .two-columns {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 750px) {
+  .big-number {
+    font-size: 64px;
+  }
+}
+
+
+/* new ideas */
+
+.lab-section {
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 52px;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+}
+
+.lab-section img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.text-box {
+  position: relative;
+  margin: 36px;
+  max-width: 470px;
+  background: #f4f6f1;
+  padding: 40px;
+  border-radius: 6px;
+}
+
+.text-box p {
+  color: #4d6156;
+  margin-top: 6px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.tags span {
+  border: 1px solid rgba(20, 38, 30, 0.16);
+  border-radius: 99px;
+  padding: 6px 16px;
+  font-size: 14px;
+}
+
+
+/* planet */
+
+.planet-section {
+  position: relative;
+  color: #fff;
+  padding: 140px 0;
+  background: #0f3d2e;
+}
+
+.planet-section > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.planet-section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(8, 30, 22, 0.9) 20%, rgba(8, 30, 22, 0.25));
+}
+
+.planet-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.planet-section .intro-text {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.three-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  margin-top: 48px;
+  max-width: 900px;
+}
+
+.three-columns h3 {
+  font-size: 25px;
+  margin-bottom: 6px;
+}
+
+.three-columns p {
+  font-size: 15.5px;
+  opacity: 0.88;
+}
+
+@media (max-width: 760px) {
+  .three-columns {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
+
+
+/* weather */
+
+.weather-block {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.weather-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: #f4f6f1;
+  border: 1px solid rgba(20, 38, 30, 0.16);
+  border-radius: 6px;
+  padding: 26px 32px;
+}
+
+.weather-card b {
+  font: 500 54px/1 'Cormorant Garamond', serif;
+}
+
+.weather-card small {
+  display: block;
+  color: #4d6156;
+  font-size: 14px;
+}
+
+
+/* footer */
+
+footer {
+  background: #0f3d2e;
+  color: #e9efe6;
+  padding: 80px 0 40px;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+footer img {
+  height: 44px;
+  margin-bottom: 18px;
+}
+
+footer h3 {
+  font: 500 15px Jost, sans-serif;
+  margin-bottom: 12px;
+  opacity: 0.7;
+}
+
+footer ul {
+  padding: 0;
+}
+
+footer li {
+  list-style: none;
+  margin: 7px 0;
+  font-size: 15px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 56px;
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  opacity: 0.75;
+}
+
+@media (max-width: 820px) {
+  .footer-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #0d1914;
+    color: #e9efe6;
+  }
+  header.solid {
+    background: #0d1914;
+    color: #e9efe6;
+    box-shadow: 0 1px 0 rgba(233, 239, 230, 0.18);
+  }
+  header.solid .logo .logo-white {
+    display: block;
+  }
+  header.solid .logo .logo-green {
+    display: none;
+  }
+  header.open {
+    background: #0d1914;
+    color: #e9efe6;
+  }
+  header.open nav {
+    background: #0d1914;
+  }
+  header.open nav a {
+    border-bottom: 1px solid rgba(233, 239, 230, 0.18);
+  }
+  header.open .logo .logo-white {
+    display: block;
+  }
+  header.open .logo .logo-green {
+    display: none;
+  }
+  .intro-text {
+    color: #a4b5a9;
+  }
+  .alt-background {
+    background: #13241c;
+  }
+  .category-card {
+    background: #13241c;
+  }
+  .big-number {
+    color: #7fa23a;
+  }
+  .text-box {
+    background: #0d1914;
+  }
+  .text-box p {
+    color: #a4b5a9;
+  }
+  .tags span {
+    border: 1px solid rgba(233, 239, 230, 0.18);
+  }
+  .weather-card {
+    background: #0d1914;
+    border: 1px solid rgba(233, 239, 230, 0.18);
+  }
+  .weather-card small {
+    color: #a4b5a9;
+  }
+}
