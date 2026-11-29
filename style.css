@@ -746,3 +746,61 @@ footer a:hover {
     color: #a4b5a9;
   }
 }
+
+/* Faciales.html*/
+
+.page-title {
+  background: #0f3d2e;
+  color: #fff;
+  padding: 150px 0 70px;
+}
+
+.page-title h1 {
+  font-size: 56px;
+}
+
+.page-title p {
+  max-width: 46ch;
+  margin-top: 14px;
+  font-size: 19px;
+  opacity: 0.92;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-photo {
+  overflow: hidden;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.gallery-photo img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.8s;
+}
+
+.gallery-photo:hover img {
+  transform: scale(1.05);
+}
+
+.gallery figcaption {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #4d6156;
+}
+
+@media (max-width: 700px) {
+  .page-title h1 {
+    font-size: 42px;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
