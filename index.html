@@ -1,23 +1,27 @@
 <!DOCTYPE html>
+<!--English language in browser searches  -->
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Nature du Monde</title>
+    <!--tipography from google fonts-->
   <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-    <!-- styles -->
+    <!-- CSS connection -->
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <!-- header -->
     <header id="site-header">
       <div class="container">
+        <!-- logo change color with scrolling -->
         <a class="logo" href="#top" aria-label="Nature du Monde">
           <img class="logo-white" src="img/logo_white.png" alt="Nature du Monde">
           <img class="logo-green" src="img/logo_green.png" alt="">
         </a>
+        <!-- Top Menu -->
         <nav id="main-menu" aria-label="Products">
         <a href="faciales.html">Face</a>
           <a href="#categories">Body</a>
@@ -37,10 +41,11 @@
         <button class="hamburger" id="hamburger-button" aria-expanded="false">Menu</button>
       </div>
     </header>
-    <!-- main -->
+    <!-- main container -->
     <main id="top">
       <!-- hero -->
       <div class="hero">
+        <!-- Video, music and hero image -->
         <img src="img/videoframe.jpg" alt="">
         <video id="hero-video" src="media/hero-video.mp4" poster="media/hero-poster.jpg" loop muted playsinline preload="metadata"></video>
         <audio id="hero-music" src="media/music.mp3" loop preload="none"></audio>
@@ -56,7 +61,7 @@
           <span>Play our film</span>
         </button>
       </div>
-      <!-- categories -->
+      <!-- categories gallery -->
       <section id="categories">
         <div class="container">
           <h2>Eight ways to care, one source: nature.</h2>
@@ -121,7 +126,7 @@
           </div>
         </div>
       </section>
-      <!-- about us -->
+      <!-- about us section-->
       <section id="about" class="alt-background">
         <div class="container two-columns">
           <img src="img/planta.jpg" alt="Fresh green leaves">
@@ -134,7 +139,7 @@
           </div>
         </div>
       </section>
-      <!-- innovation -->
+      <!-- innovation section -->
       <section>
         <div class="container">
           <h2>New ideas, ready quickly.</h2>
@@ -153,7 +158,7 @@
           </div>
         </div>
       </section>
-      <!-- planet -->
+      <!-- planet section -->
       <section class="planet-section" id="planet">
         <img src="img/mundo_y_manos.jpg" alt="A glass globe held in open hands">
         <div class="container">
@@ -175,7 +180,7 @@
           </div>
         </div>
       </section>
-      <!-- weather -->
+      <!-- weather API-->
       <section class="alt-background">
         <div class="container weather-block">
           <div style="flex:1;min-width:260px">
@@ -184,6 +189,7 @@
           </div>
           <div class="weather-box">
             <div class="weather-card" aria-live="polite">
+              <!-- Here you can find the information of the API -->
               <b id="weather-temp">--°</b>
               <div>
                 <span id="weather-condition">Checking the weather</span>
@@ -195,7 +201,7 @@
         </div>
       </section>
     </main>
-    <!-- footer -->
+    <!-- footer section-->
     <footer>
       <div class="container">
         <div class="footer-columns">
@@ -221,7 +227,7 @@
             </ul>
           </div>
           <div>
-            <h3>&nbsp;</h3>
+            <h3>&nbsp;</h3> <!-- without text so it leave a space there -->
             <ul>
               <li>
                 <a href="#categories">Baby</a>
@@ -261,7 +267,7 @@
         </div>
       </div>
     </footer>
-    <!-- javascript -->
+    <!-- javascript conncection -->
     <script src="script.js">
     </script>
   </body>

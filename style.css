@@ -1,47 +1,46 @@
 /* Nature du Monde - styles */
-
+/* asteriks helpos to take off the margins of the page */
 * {
   margin: 0;
   box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 76px;
+  /*makes the menu links (#categories, #about, #planet) scroll smoothly to their section.*/
+  scroll-behavior: smooth; 
+  /*leaves 76 px of space at the top, the height of the fixed header, so the section title isn't hidden behind it.*/
 }
-
+/*all the pages have white background color and letter black color*/
 body {
   background: #f4f6f1;
   color: #14261e;
   font: 300 17px/1.7 Jost, system-ui, sans-serif;
 }
-
+/*It assures that the images are fit to space, not biger than the screen size*/
 img {
   max-width: 100%;
   display: block;
 }
-
+/*all "a labels"  without decoration and color inherit (color gray dark)*/
 a {
   color: inherit;
   text-decoration: none;
 }
-
+/*I choose a fon-weight of 500 and selected the font Cormorant Garamond*/
 h1,h2,h3 {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: -0.01em;
-}
+  }
 
 h2 {
   font-size: 56px;
   margin-bottom: 18px;
 }
-
+/*Space uper and down label section*/
 section {
   padding: 112px 0;
 }
-
+/*this is the class of the main container*/
 .container {
   max-width: 1240px;
   margin: 0 auto;
@@ -57,31 +56,31 @@ section {
 .alt-background {
   background: #e7ede2;
 }
-
+/*media queries to responsive design, size dektop*/
 @media (max-width: 1250px) {
   h2 {
     font-size: 52px;
   }
 }
-
+/*media queries to responsive design, laptop*/
 @media (max-width: 1050px) {
   h2 {
     font-size: 45px;
   }
 }
-
+/*media queries to responsive design, size mini laptop*/
 @media (max-width: 900px) {
   h2 {
     font-size: 38px;
   }
 }
-
+/*media queries to responsive design, size tablet*/
 @media (max-width: 820px) {
   section {
     padding: 80px 0;
   }
 }
-
+/*media queries to responsive design, size minitablet*/
 @media (max-width: 780px) {
   h2 {
     font-size: 34px;
@@ -90,7 +89,7 @@ section {
 
 
 /* header */
-
+/*This code makes our menu header remains fixed in the upper part of the page*/
 header {
   position: fixed;
   top: 0;
@@ -101,13 +100,13 @@ header {
   color: #fff;
   transition: background 0.3s, color 0.3s, box-shadow 0.3s;
 }
-
+/*white background and a dark green font with a shadow gradient*/
 header.solid {
   background: #f4f6f1;
   color: #14261e;
-  box-shadow: 0 1px 0 rgba(20, 38, 30, 0.16);
 }
-
+/*this container have the logo, menu and hamburger botton menu ( only in mobile and tablets size)
+and used flexbox to separate the content */
 header .container {
   display: flex;
   align-items: center;
@@ -115,20 +114,20 @@ header .container {
   height: 100%;
   gap: 24px;
 }
-
+/*added the height of the logo*/
 .logo img {
   height: 56px;
   width: auto;
 }
-
+/*logo change color with scrolling, this class disapear the logo*/
 .logo .logo-green {
   display: none;
 }
-
+/*logo change color with scrolling, this class disapear the logo*/
 header.solid .logo .logo-white {
   display: none;
 }
-
+/*logo change color with scrolling, this class appear the logo*/
 header.solid .logo .logo-green {
   display: block;
 }
