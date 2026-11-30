@@ -28,12 +28,35 @@ menuLinks.forEach(function (link) {
   };
 });
 
-// play our film button
-soundToggle.onclick = function () {
-  let isActive = soundToggle.getAttribute("aria-pressed") === "true";
-  soundToggle.setAttribute("aria-pressed", !isActive);
-  soundToggle.querySelector("span").textContent = isActive ? "Play our film" : "Sound on";
-};
+
+
+
+// play our film button (only on the home page)
+let heroVideo = document.getElementById("hero-video");
+let heroMusic = document.getElementById("hero-music");
+
+if (soundToggle) {
+  soundToggle.onclick = function () {
+    let isPlaying = soundToggle.getAttribute("aria-pressed") === "true";
+
+    if (isPlaying) {
+      // stop the video and the music
+      heroVideo.pause();
+      heroMusic.pause();
+      soundToggle.setAttribute("aria-pressed", "false");
+      soundToggle.querySelector("span").textContent = "Play our film";
+    } else {
+      // start the video and the music (both repeat forever)
+      heroVideo.play();
+      heroMusic.play();
+      soundToggle.setAttribute("aria-pressed", "true");
+      soundToggle.querySelector("span").textContent = "Stop";
+    }
+  };
+}
+
+
+
 
 
 // weather
