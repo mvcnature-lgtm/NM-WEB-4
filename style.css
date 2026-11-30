@@ -131,7 +131,7 @@ header.solid .logo .logo-white {
 header.solid .logo .logo-green {
   display: block;
 }
-
+/*Menu separation using flexbox*/
 nav {
   display: flex;
   gap: 22px;
@@ -143,22 +143,22 @@ nav a {
   padding: 6px 0;
   border-bottom: 1px solid transparent;
 }
-
+/*this code create the line effect*/
 nav a:hover {
   border-color: currentColor;
 }
-
+/*This class only can only be viewed on a mobile, but in other sizes disappear */
 nav .mobile-only {
   display: none;
 }
-
+/*These are the styles of the second menu of the right side (about us & sustainability)*/
 .company-links {
   display: flex;
   gap: 22px;
   font-size: 15px;
   font-weight: 500;
 }
-
+/*This are the styles of hamburger button that appears in the mobile size and tablets size*/
 .hamburger {
   display: none;
   background: none;
@@ -169,7 +169,7 @@ nav .mobile-only {
   font: inherit;
   cursor: pointer;
 }
-
+/*This are thee styles for the size desktop*/
 @media (max-width: 1180px) {
   .hamburger {
     display: block;
@@ -208,7 +208,7 @@ nav .mobile-only {
     display: block;
   }
 }
-
+/*This is the logo size for tablet size*/
 @media (max-width: 700px) {
   .logo img {
     height: 44px;
@@ -217,7 +217,7 @@ nav .mobile-only {
 
 
 /* hero */
-
+/*This is the class to positioning the hero image full screen width*/
 .hero {
   position: relative;
   min-height: 100vh;
@@ -226,7 +226,7 @@ nav .mobile-only {
   color: #fff;
   background: #0f3d2e;
 }
-
+/*This will make the image full screen size*/
 .hero > img {
   position: absolute;
   top: 0;
@@ -235,7 +235,7 @@ nav .mobile-only {
   height: 100%;
   object-fit: cover;
 }
-
+/*This will make the video full screen size*/
 .hero > video {
   position: absolute;
   top: 0;
@@ -275,7 +275,7 @@ nav .mobile-only {
   font-size: 19px;
   opacity: 0.92;
 }
-
+/*this is the left side button of hero*/
 .button {
   display: inline-block;
   padding: 15px 32px;
@@ -286,12 +286,12 @@ nav .mobile-only {
   font-size: 16px;
   transition: background 0.2s, color 0.2s;
 }
-
+/*this is the change color effect when you put the mouse on the button*/
 .button:hover {
   background: #b9742e;
   color: #fff;
 }
-
+/*This are the syles of reproduction button of the video*/
 .sound-button {
   position: absolute;
   right: 28px;
@@ -309,12 +309,12 @@ nav .mobile-only {
   font: 400 14px Jost, sans-serif;
   cursor: pointer;
 }
-
+/*change the width and height of the button little arrow*/
 .sound-button svg {
   width: 14px;
   height: 14px;
 }
-
+/* change the size of the titel deskotp size*/
 @media (max-width: 1400px) {
   .hero h1 {
     font-size: 60px;
